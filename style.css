@@ -1,0 +1,95 @@
+body {
+    background: linear-gradient(135deg, #eef2f3, #dfe9f3);
+    font-family: "Poppins", sans-serif;
+    padding-bottom: 40px;
+}
+
+.card {
+    border: none;
+    border-radius: 18px;
+    overflow: hidden;
+    background: #ffffffee;
+    backdrop-filter: blur(8px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+    transition: transform .3s ease, box-shadow .3s ease;
+}
+
+.card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.12);
+}
+
+.card-header {
+    background: linear-gradient(135deg, #4A7BF7, #567DF4);
+    color: white;
+    padding: 18px 25px;
+    font-weight: 600;
+    font-size: 20px;
+}
+
+label {
+    font-weight: 600;
+    margin-bottom: 5px;
+    display: block;
+    color: #3a3a3a;
+}
+
+input[type="text"],
+input[type="date"] {
+    border: 2px solid #e1e1e1;
+    padding: 10px 12px;
+    border-radius: 10px;
+    transition: .2s;
+}
+
+input:focus {
+    border-color: #4A7BF7;
+    box-shadow: 0 0 0 3px rgba(74, 123, 247, 0.15);
+}
+
+.btn-primary {
+    background: #4A7BF7;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 12px;
+    font-weight: 600;
+    transition: .25s;
+}
+
+.btn-primary:hover {
+    background: #3b6be0;
+    transform: translateY(-2px);
+}
+
+table tr {
+    transition: 0.25s ease;
+    cursor: pointer;
+}
+
+table tr:hover {
+    background: #eef3ff !important;
+    transform: scale(1.01);
+}
+
+.btn {
+    transition: 0.25s ease;
+    font-weight: 600;
+    border-radius: 10px;
+}
+
+.btn-success:hover {
+    transform: translateY(-2px);
+    background: #2fb36c;
+}
+
+.btn-warning:hover {
+    transform: translateY(-2px);
+    background: #e7a500;
+}
+
+.btn-danger:hover {
+    transform: translateY(-2px);
+    background: #d93636;
+}
+
+
